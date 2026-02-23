@@ -1,0 +1,114 @@
+/* Reset */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Grid Layout */
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Card Design */
+.card {
+  background: white;
+  width: 230px;
+  padding: 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Image */
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Phone Name */
+.phone-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Price */
+.phone-price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0077cc;
+}
+
+/* Detail Page Layout */
+.detail-box {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+/* Detail Image */
+.detail-img {
+  max-width: 300px;
+}
+
+/* Detail Text */
+.detail-info {
+  max-width: 400px;
+  text-align: left;
+}
+
+/* Description */
+.description {
+  margin-top: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 8px 14px;
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #005fa3;
+}
